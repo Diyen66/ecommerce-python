@@ -1,0 +1,8 @@
+ {
+            "A01": {"Nama": "Beras 5kg", "Harga_beli": 50000, "Harga_jual": 60000},
+            "A02": {"Nama": "Gula 1kg", "Harga_beli": 13000, "Harga_jual": 15000},
+            "A03": {"Nama": "Minyak 1L", "Harga_beli": 18000, "Harga_jual": 20000},
+            "A04": {"Nama": "Indomie", "Harga_beli": 3000, "Harga_jual": 3500},
+            "A05": {"Nama": "Telur 1kg", "Harga_beli": 20000, "Harga_jual": 25000},
+            "A06": {"Nama": "Tepung 1kg", "Harga_beli": 12000, "Harga_jual": 15000}
+        }
